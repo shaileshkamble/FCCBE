@@ -1,0 +1,12 @@
+{
+  "msn": {
+    "displayName": "MSN",
+    "checks": [
+      { "name": "titleLength", "params": { "max": 50, "fatal": true } },
+      { "name": "prohibitedTerms", "params": { "terms": ["gambling", "scam", "illicit"] } },
+      { "name": "requiresImage", "params": { "minImages": 1 } },
+      { "name": "assetAttribution", "params": { "required": true } }
+    ],
+    "publisher": "msnAdapter"
+  }
+}

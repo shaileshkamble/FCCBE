@@ -1,0 +1,79 @@
+touch publish_logs.jsonl
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+undefined
+{
+  "attemptId": "519d2f17-772c-4dfc-82c6-dd9b77d59994",
+  "ok": true,
+  "validation": {
+    "ok": true,
+    "results": [
+      {
+        "ok": true,
+        "code": "TITLE_OK",
+        "message": "Title length OK",
+        "meta": {
+          "length": 3
+        }
+      },
+      {
+        "ok": true,
+        "code": "PROHIBITED_OK",
+        "message": "No prohibited terms found"
+      },
+      {
+        "ok": true,
+        "code": "IMAGES_OK",
+        "message": "Has required images (1)"
+      },
+      {
+        "ok": true,
+        "code": "ATTR_OK",
+        "message": "All images have attribution"
+      }
+    ]
+  }
+}
+{
+  "attemptId": "2c89f0a1-468e-467f-bd52-4c43f05ad4ef",
+  "ok": true,
+  "validation": {
+    "ok": true,
+    "results": [
+      {
+        "ok": true,
+        "code": "TITLE_OK",
+        "message": "Title length OK",
+        "meta": {
+          "length": 2
+        }
+      },
+      {
+        "ok": true,
+        "code": "PROHIBITED_OK",
+        "message": "No prohibited terms found"
+      },
+      {
+        "ok": true,
+        "code": "IMAGES_OK",
+        "message": "Has required images (1)"
+      },
+      {
+        "ok": true,
+        "code": "ATTR_OK",
+        "message": "All images have attribution"
+      }
+    ]
+  }
+}
